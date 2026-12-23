@@ -1,0 +1,158 @@
+%-------------------------
+% Starting CV: one page, A4, 10pt, single column. Copy it to cv/CV.tex and replace every [[...]].
+% Layout: Jake Gutierrez (MIT), based on https://github.com/sb2nov/resume
+% For a CV in Spanish, change the babel line to: \usepackage[spanish,es-noquoting]{babel}
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{cmap}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\hypersetup{
+  pdftitle={CV - [[Full Name]]},
+  pdfauthor={[[Full Name]]},
+}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape [[Full Name]]} \\ \vspace{2pt}
+    \small [[Headline: the role you are looking for]] \\ \vspace{1pt}
+    \small [[City, Country]] $|$ [[phone]] $|$ \href{mailto:[[email]]}{\underline{[[email]]}} \\ \vspace{1pt}
+    \small \href{https://www.linkedin.com/in/[[user]]/}{\underline{linkedin.com/in/[[user]]}} $|$
+    \href{https://github.com/[[user]]}{\underline{github.com/[[user]]}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+\small{[[Two or three sentences: profession and years of experience, the closest experience to the offer with one result, and the aim.]]}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {[[Job title]]}{[[Mon YYYY - Present]]}
+      {[[Employer]]}{[[City, Country]]}
+      \resumeItemListStart
+        \resumeItem{[[What you did, with which tool, and the result with a number.]]}
+        \resumeItem{[[What you did, with which tool, and the result with a number.]]}
+      \resumeItemListEnd
+    \resumeSubheading
+      {[[Job title]]}{[[Mon YYYY - Mon YYYY]]}
+      {[[Employer]]}{[[City, Country]]}
+      \resumeItemListStart
+        \resumeItem{[[What you did, with which tool, and the result with a number.]]}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{[[Project]]} $|$ \emph{[[tools]]}}{[[YYYY]]}
+      \resumeItemListStart
+        \resumeItem{[[What it does and what you built.]]}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {[[Degree]]}{[[YYYY - YYYY]]}
+      {[[Institution]]}{[[City, Country]]}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{[[Group]]}{: [[skills]]} \\
+    \textbf{[[Group]]}{: [[skills]]} \\
+    \textbf{Languages}{: [[language and level]]}
+  }}
+\end{itemize}
+
+\end{document}

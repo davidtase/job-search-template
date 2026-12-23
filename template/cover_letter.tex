@@ -1,0 +1,64 @@
+%-------------------------
+% Starting cover letter: one page, 300 to 420 words, six blocks (notes/cover-letter-plot.md).
+% Copy it to offers/<role>/<company>/Cover_Letter_<Company>.tex and replace every [[...]].
+% For a letter in Spanish, change the babel line to: \usepackage[spanish,es-noquoting]{babel}
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{cmap}
+\usepackage[a4paper, top=2.4cm, bottom=2.4cm, left=2.8cm, right=2.8cm]{geometry}
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage[hidelinks,
+  pdfauthor={[[Full Name]]},
+  pdftitle={Cover letter - [[Full Name]]}]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.85em}
+\urlstyle{same}
+
+\begin{document}
+
+{\Large\bfseries [[Full Name]]}\\[3pt]
+{\small [[City, Country]] \ $|$ \ [[phone]] \ $|$ \ \href{mailto:[[email]]}{[[email]]} \ $|$ \ \href{https://www.linkedin.com/in/[[user]]/}{linkedin.com/in/[[user]]}}
+
+\vspace{-0.2em}
+\rule{\textwidth}{0.4pt}
+
+\vspace{0.6em}
+
+[[City, date]]
+
+[[Hiring team]]\\
+{[[Company]]}
+
+\textbf{Ref.: [[Position, as the offer names it]]}
+
+\vspace{0.4em}
+
+[[Greeting]]
+
+[[1. Opening: the position, and the two parts of your profile that matter for it.]]
+
+[[2. Closest experience: what you did and one or two results with numbers.]]
+
+[[3. Second pillar: the other job or the main project.]]
+
+[[4. Gap: what you lack, in one neutral sentence, and what is nearest to it. Leave out if there is none.]]
+
+[[5. Practical requirements the offer asks for: languages, travel, availability.]]
+
+[[6. Close: one formal line saying you are available for an interview.]]
+
+[[Sign-off]]
+
+[[Full Name]]
+
+\end{document}
