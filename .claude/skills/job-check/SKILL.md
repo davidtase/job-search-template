@@ -19,7 +19,7 @@ The scripts below read public result pages in the user's own Chrome. They were w
    ```
 2. Compute the date window: offers posted on or after today minus 7 days.
 3. Get the ids already in the tracker: `python3 tools/known_ids.py`. Paste each list into the `K` constant of the scripts below.
-4. Choose the queries from the target roles in `AGENTS.md`, "My settings": role names in Spanish and English, plus the main tools. Save the list that works in the tracker. Below, `<q>` is one query in lower case with hyphens, e.g. `analista-de-datos`.
+4. Choose the queries from the target roles in `AGENTS.md`, "My settings": role names in Spanish and English, plus the main tools or specialities of the field. Save the list that works in the tracker. Below, `<q>` is one query in lower case with hyphens, e.g. `analista-contable`.
 5. Never navigate a tab where the user is in the middle of filling a form.
 
 ## 1. Search (results only, no reading yet)

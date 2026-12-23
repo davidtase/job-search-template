@@ -10,8 +10,8 @@ Anything still in `[brackets]` is not set: ask the user before relying on it, ne
 |---|---|
 | Name on the CV | [Full Name] |
 | Pronouns, for notes about the user | [pronouns] |
-| Target roles | [e.g. Data Analyst, Backend Developer] |
-| Role folders under `offers/` | [e.g. `DataAnalyst`, `Backend`] |
+| Target roles | [e.g. Accountant, Sales Manager, Nurse, Developer] |
+| Role folders under `offers/` | [one per target role, e.g. `Accountant`] |
 | Location and work model | [city; on-site, hybrid or remote; relocation yes or no] |
 | Seniority | [junior, semi-senior, senior] |
 | Languages and levels | [each language and its level] |
@@ -30,7 +30,7 @@ Do this when the user asks for it, or when the table above still has brackets an
 2. Ask, in small batches, for what the documents do not say: the settings above, results with numbers, and which tools were used in which job.
 3. Fill in "My settings", the fact bank in `notes/cover-letter-plot.md`, "Answers to reuse" in `notes/applications-tracker.md` and the STAR examples in `notes/interview-prep.md`. Write only what the user confirmed.
 4. Add the user's own rules (a job title, a language level, a tool never to be claimed) to `RULES` in `tools/check_tex.py`, so a script enforces them.
-5. Copy `template/cv.tex` to `cv/CV.tex`, fill it in, build it and check it (see "Build").
+5. Copy `template/cv.tex` to `cv/CV.tex`, keep only the sections and links that the user's field uses, fill it in, build it and check it (see "Build").
 6. Check that the repository is private before the first commit with personal data: `git remote -v`, then ask the user to confirm it on GitHub.
 
 ## How to work

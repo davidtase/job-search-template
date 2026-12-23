@@ -17,6 +17,19 @@ It was built for a search in Argentina, so the `job-check` skill covers Computra
 4. Open Claude Code in the folder and type: **"Do the first-time setup in AGENTS.md"**. It reads your CV, asks you what is missing, and fills in your settings, your fact bank and your base CV.
 5. For the job-site checks and the forms, install the Claude in Chrome extension and sign in to the job sites yourself.
 
+## Adapt it to your role
+
+Nothing is tied to one profession. The setup asks for your target roles and writes them in these places, which you can edit at any time:
+
+| What | Where |
+|---|---|
+| Target roles, seniority, location, languages, salary | `AGENTS.md`, "My settings" |
+| Your experience, results and what you must never claim | `notes/cover-letter-plot.md`, "Fact bank" |
+| Which job to put first in the letter for each kind of offer | `notes/cover-letter-plot.md`, table under "The plot" |
+| Which offers to accept or skip | `notes/applications-tracker.md`, "User's instructions" |
+| Search words for the job sites | chosen from your target roles at the first `job-check`, then saved in the tracker |
+| Sections of the CV | `cv/CV.tex`: remove Projects or the GitHub link if your field does not use them, and add others such as Certifications |
+
 ## Use it
 
 | Say | What happens |

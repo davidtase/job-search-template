@@ -9,7 +9,7 @@ Adapted from the `/expand` command of the open-source ai-job-search project. **A
 
 1. **Read the fact bank,** so nothing already there is proposed again.
 2. **Sources,** in this order:
-   - Their repositories (local clones, or the GitHub account in the fact bank): READMEs, languages, topics.
+   - Their repositories, if they have any (local clones, or the GitHub account in the fact bank): READMEs, languages, topics.
    - Their publications and the pages of their courses and certificates.
    - Documents they put in `private/`.
    - Their LinkedIn profile only if they paste or export it; do not browse LinkedIn.
